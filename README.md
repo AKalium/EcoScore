@@ -1,1 +1,1 @@
-# EcoScore
+# ecoScore
